@@ -9,7 +9,7 @@ How to run AphelionOS on Linux - based Operating Systems:
 Install qemu first. for instructions on how to do that, check out:
 https://www.qemu.org/download/
 
-Download from the latest release tag, Unzip, CD into the directory using the terminal and run the "run.sh" via the terminal (do so  with ./run.sh , (if it doesnt work give it proper executing permissions). type 1 and hit enter.
+Download from the latest release tag, Unzip, CD into the directory using the terminal and run the "run.sh" via the terminal (do so  with "./run.sh" . if it doesnt work give it proper executing permissions). type 1 and hit enter.
 What you should expect:
 Expect everything to function properly.
 
