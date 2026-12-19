@@ -8,13 +8,20 @@ How to run AphelionOS on Linux - based Operating Systems:
 
 Install qemu first. for instructions on how to do that, check out:
 https://www.qemu.org/download/
-Run the "run.sh" via the terminal. Choose your boot medium by typing either 1 or 2.(ISO recommended, as it gets tested most often)
+
+Download from the latest release tag, Unzip, CD into the directory using the terminal and run the "run.sh" via the terminal (do so  with "./run.sh" . if it doesnt work give it proper executing permissions). type 1 and hit enter.
 What you should expect:
 Expect everything to function properly.
 
 ******************************************
 How to run AphelionOS On Windows / MacOS:
 ******************************************
+
+
+for version 1.5 there is no Windows/MacOS support. you can run 1.4 though!
+
+for 1.4:
+
 
 Put the ISO image into An virtualization platform (Like Vmware or Virtualbox),
 Select "other" In the OS list (On virtualbox)
@@ -23,11 +30,6 @@ Give it ~5 MegaBytes of memory and ~5 MegaBytes of disk space
 What you should expect on Windows / MacOS:
 You should expect sound to (PROBABLY) not work. You (PROBABLY) need extra configuration on virtualbox for sound to work.
 Configuration that has not been properly documented yet.
-I am currently not able to find the proper cconfiguration because 
-I am on GNOME Fedora Linux 45 and Virtualbox does not have support for Fedora 45 yet. 
-For those willing to try:
-This is the QEMU sound configuration that makes it work on Linux:
 
-    "-audiodev sdl,id=snd0 -machine pcspk-audiodev=snd0"
-If you find the proper sound configuration please comment it on my YouTube channel and i will credit you for the discovery If you want to be credited of course (please make that clear)
-My youtube channel is @squidy_fish (If you for whatever reason can not find it, search up "aphelionos" on youtube and try to look for an eevee profile picture) 
+If one of you guys somehow finds the proper sound configuration please comment it on my YouTube channel and i will credit you for the discovery If you want to be credited of course (please make that clear)
+My youtube channel is @squidy_fish (If you for whatever reason can not find it, search up "aphelionos" on youtube and try to look for an eevee profile picture)
