@@ -75,6 +75,8 @@ If it says "guru meditation" you forgot to set OS version to Other/Unknown (64 b
 
 IMPORTANT: Expect audio to not work for Windows/MacOS. I'm working towards making audio work on windows/MacOS. 
 
+Oh and you can expand the window a bit if you are struggling to see the edges.
+
 BTW, the machine view can be pretty small. Just increase the size here in case you didn't know.
 <img width="1966" height="1294" alt="image" src="https://github.com/user-attachments/assets/526fce49-7aa2-4b9e-9e2b-ae21fdf53ed3" />
 
