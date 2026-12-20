@@ -1,8 +1,11 @@
-Hello and thanks for checking out AphelionOS v1.5!
+Hello and thanks for checking out AphelionOS v1.5.1!
 
 To run AphelionOS, check out HOWTORUN.md
 
-Here's the new additions:
+Heres the 1.5.1 additions:
+- Windows and MacOS virtualization support for 1.5
+
+Here's the new 1.5 additions:
 -  Option to choose what theme you want on boot
 
 -  An entire filesystem, with the following commands:
