@@ -33,7 +33,7 @@ Here's the new 1.5 additions:
 I also added an easter egg, Youll have to look into the source code to find it :-) 
 
 For installation instructions, check out HOWTORUN.MD
-For Dowwnloading it, Download from the latest release tag
+For Downloading it, Download from the latest release tag
 
 
 <img width="966" height="539" alt="Screenshot_20261219_153110" src="https://github.com/user-attachments/assets/126743d6-3afb-4a5f-a57f-e2d59f38e10c" />
