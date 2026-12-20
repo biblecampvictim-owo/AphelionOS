@@ -7,10 +7,11 @@ SRC_DIR=src
 TOOLS_DIR=tools
 BUILD_DIR=build
 ISO_DIR=$(BUILD_DIR)/iso
+VER ?= 1.5.1
 
 .PHONY: all floppy_image iso kernel bootloader clean always tools_fat
 
-all: floppy_image iso tools_fat
+all: floppy_image iso tools_fat $(BUILD_DIR)/fat32.img $(BUILD_DIR)/fat32_$(VER).vdi
 
 #floppeh
 floppy_image: $(BUILD_DIR)/main_floppy.img
@@ -55,6 +56,22 @@ tools_fat: $(BUILD_DIR)/tools/fat
 $(BUILD_DIR)/tools/fat: always $(TOOLS_DIR)/fat/fat.c
 	mkdir -p $(BUILD_DIR)/tools
 	$(CC) -g -o $(BUILD_DIR)/tools/fat $(TOOLS_DIR)/fat/fat.c
+
+#fat32
+$(BUILD_DIR)/fat32.img:
+	dd if=/dev/zero of=$(BUILD_DIR)/fat32.img bs=1M count=64
+	mkfs.fat -F 32 -n "DATA" $(BUILD_DIR)/fat32.img
+
+#vbox wrapper
+$(BUILD_DIR)/fat32_$(VER).vdi: $(BUILD_DIR)/fat32.img
+	@if [ ! -f $(abspath $(BUILD_DIR)/fat32_$(VER).vdi) ]; then \
+		if command -v VBoxManage >/dev/null 2>&1; then \
+			echo "Creating VirtualBox VDI for version $(VER)..."; \
+			VBoxManage convertfromraw $(abspath $(BUILD_DIR)/fat32.img) $(abspath $(BUILD_DIR)/fat32_$(VER).vdi) --format VDI; \
+		else \
+			echo "VBoxManage not found, skipping fat32_$(VER).vdi"; \
+		fi \
+	fi
 
 always:
 	mkdir -p $(BUILD_DIR)
