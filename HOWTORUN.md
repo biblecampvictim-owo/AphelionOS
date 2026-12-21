@@ -74,14 +74,28 @@ step 18: Now boot it. If you did everything right, You should now be welcomed! m
 Instructions for if something doesn't work:
 *******************************************
 
+If none of your issues are covered here below, post it as an issue in the issues tab.
+
 If audio does not work right off the bat, make sure the Audio Controller is at ICH AH97, and try selecting different Host audio drivers until you find the one
 that fits your own operating system.
 <img width="602" height="324" alt="image" src="https://github.com/user-attachments/assets/71e3a27e-34d5-4f63-aa9e-b5d370a447a3" />
 
 
+
+Make sure to check virtualbox logs in case of audio issues! (Or any issue in general). It can reveal more than you think!
+
+
+
+<img width="710" height="645" alt="image" src="https://github.com/user-attachments/assets/a597f8ae-6a57-48f3-8749-565de10281e7" />
+
+In this example i had set the Host audio driver to "default". VirtualBox failed to recognize it. After I changed the host audio driver to PulseAudio, It worked for me! It can be different for everyone, so make sure to try all of them.
+
+<img width="1113" height="109" alt="image" src="https://github.com/user-attachments/assets/8614ec8c-6efb-40c8-84fb-5734e802296f" />
+
+
 If it says something along the lines of "ATA Device not found" You (probably) accidentally did step 14 / step 15 wrong. You will have to retry.
 
-If it says "guru meditation" you forgot to set OS version to Other/Unknown (64 bit).
+If it says "guru meditation" you (probably) forgot to set OS version to Other/Unknown (64 bit).
 
 Oh and you can expand the window a bit if you are struggling to see the edges.
 
