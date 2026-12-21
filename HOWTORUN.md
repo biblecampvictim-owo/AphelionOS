@@ -70,11 +70,18 @@ step 18: Now boot it. If you did everything right, You should now be welcomed! m
 
 <img width="1217" height="738" alt="image" src="https://github.com/user-attachments/assets/e28c4b86-b13a-4379-b24f-f63d36a9346a" />
 
+*******************************************
+Instructions for if something doesn't work:
+*******************************************
+
+If audio does not work right off the bat, make sure the Audio Controller is at ICH AH97, and try selecting different Host audio drivers until you find the one
+that fits your own operating system.
+<img width="602" height="324" alt="image" src="https://github.com/user-attachments/assets/71e3a27e-34d5-4f63-aa9e-b5d370a447a3" />
+
+
 If it says something along the lines of "ATA Device not found" You (probably) accidentally did step 14 / step 15 wrong. You will have to retry.
 
 If it says "guru meditation" you forgot to set OS version to Other/Unknown (64 bit).
-
-IMPORTANT: Expect audio to not work for Windows/MacOS. I'm working towards making audio work on windows/MacOS. 
 
 Oh and you can expand the window a bit if you are struggling to see the edges.
 
