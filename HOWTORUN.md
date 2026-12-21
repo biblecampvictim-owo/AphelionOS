@@ -76,7 +76,7 @@ Instructions for if something doesn't work:
 
 If none of your issues are covered here below, post it as an issue in the issues tab.
 
-If audio does not work right off the bat, make sure the Audio Controller is at ICH AH97, and try selecting different Host audio drivers until you find the one
+If audio does not work right off the bat, make sure the Audio Controller is at ICH AH97, and try selecting different Host Audio Drivers until you find the one
 that fits your own operating system.
 <img width="602" height="324" alt="image" src="https://github.com/user-attachments/assets/71e3a27e-34d5-4f63-aa9e-b5d370a447a3" />
 
@@ -88,7 +88,7 @@ Make sure to check virtualbox logs in case of audio issues! (Or any issue in gen
 
 <img width="710" height="645" alt="image" src="https://github.com/user-attachments/assets/a597f8ae-6a57-48f3-8749-565de10281e7" />
 
-In this example i had set the Host audio driver to "default". VirtualBox failed to recognize it. After I changed the host audio driver to PulseAudio, It worked for me! It can be different for everyone, so make sure to try all of them.
+In this example i had set the Host Audio Driver to "default". VirtualBox failed to recognize it. After I changed the host audio driver to PulseAudio, It worked for me! It can be different for everyone, so make sure to try all of them.
 
 <img width="1113" height="109" alt="image" src="https://github.com/user-attachments/assets/8614ec8c-6efb-40c8-84fb-5734e802296f" />
 
