@@ -1,7 +1,10 @@
-Hello and thanks for checking out AphelionOS v1.5.1!
+Hello and thanks for checking out AphelionOS v1.5.2!
 
 To run AphelionOS, check out HOWTORUN.md
 
+Heres the 1.5.2 additions:
+- Working audio for VirtualBox. For instructions on how to make that work, check out HOWTORUN.md
+   
 Heres the 1.5.1 additions:
 - Windows and MacOS virtualization support for 1.5
 
