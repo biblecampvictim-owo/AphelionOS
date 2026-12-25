@@ -2,6 +2,16 @@ Hello and thanks for checking out AphelionOS v1.5.2!
 
 To run AphelionOS, check out HOWTORUN.md
 
+********************************************
+What is AphelionOS?
+********************************************
+
+AphelionOS (Aphelion Operating System) is an independent, fully open source 64 bit Operating System built from scratch and completely made by me (supalucca/@squidy_fish on YouTube).
+The project officially started on the 9th of September, 2026 as "MotionOS" but the project name got changed into "AphelionOS" on September 16th, 2026. This was done to avoid confusion with an already existing "motionEyeOS" project. While the project began on the 9th of September, 2026, it is worth mentioning that the first version (AphelionOS v0.9.6) officially got released on Oct 21, 2026.
+
+********************************************
+Below are the latest additions:
+********************************************
 Heres the 1.5.2 additions:
 - Working audio for VirtualBox. For instructions on how to make that work, check out HOWTORUN.md
    
